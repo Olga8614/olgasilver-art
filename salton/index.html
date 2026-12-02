@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ephemeral Landscapes of the Salton Sea — a photographic project by Olga Serebryannaya.">
+  <title>Ephemeral Art of the Salton Sea</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div class="title-block">
+        <p class="eyebrow">Photographic project</p>
+        <h1>Ephemeral Art<br>of the Salton Sea</h1>
+        <p class="byline">Olga Serebryannaya · California</p>
+      </div>
+      <div class="statement">
+        <p>The shores of California's Salton Sea are often described as abandoned, polluted, and dying. Yet beneath this reputation lies a place of extraordinary visual poetry. Along its ever-changing shoreline, wind, water, salt, sunlight, and human presence collaborate to create temporary works of art that exist for only moments, days, or seasons before disappearing forever.</p>
+<!-- <p>This photographic project documents these fragile, unrepeatable sculptures of the landscape. Twisted driftwood, crystalline salt formations, weathered fragments of forgotten objects, tangled vegetation, feathers, shells, and traces left by people are transformed by natural forces into compositions that resemble intentional installations. None of these artworks were designed by an artist, yet together they reveal nature's remarkable ability to create beauty from decay and impermanence.</p> -->
+<p>The Salton Sea itself is a place in transition. As water levels recede and environmental conditions shift, familiar landmarks vanish while new textures, colors, and forms emerge. Returning to the same location weeks later rarely reveals the same scene. Every photograph therefore becomes both a celebration and a record of something that no longer exists.</p>
+<p>Rather than focusing solely on environmental decline, this project invites viewers to discover resilience, imagination, and quiet beauty within a landscape that is often overlooked. It encourages us to slow down, observe closely, and recognize that even places facing profound ecological challenges continue to inspire wonder.</p>
+<p>Ultimately, these images ask a simple question: How do we value beauty that cannot be preserved? The ephemeral artworks of the Salton Sea remind us that nature is constantly creating and erasing its own masterpieces. By photographing them, I hope to preserve not the objects themselves, but the fleeting moments when light, landscape, and chance briefly come together to create something extraordinary.</p>
+      </div>
+      <section class="gallery-section">
+        <div id="gallery" class="gallery"></div>
+      </section>
+    </header>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photograph viewer">
+    <button class="close" type="button" aria-label="Close viewer">×</button>
+    <button class="nav prev" type="button" aria-label="Previous photograph">←</button>
+
+    <div class="viewer">
+      <div class="image-stage">
+        <img id="lightbox-image" src="" alt="">
+      </div>
+      <aside class="caption">
+        <p id="counter" class="counter"></p>
+        <h3 id="photo-title"></h3>
+        <p id="photo-meta" class="photo-meta"></p>
+        <p id="photo-text"></p>
+      </aside>
+    </div>
+
+    <button class="nav next" type="button" aria-label="Next photograph">→</button>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
