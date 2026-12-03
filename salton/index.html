@@ -47,32 +47,6 @@
     <button class="nav next" type="button" aria-label="Next photograph">→</button>
   </div>
 
-  <script>
-const photos = [["wheel.jpg", "A circular sculpture on the pale desert shore", "Wheel"], ["structure.jpg", "A sculptural structure with radiating poles on the shore", "Structure"], ["wooden-frame.jpg", "Weathered wooden beams on the dry lakebed", "Wooden Frame"], ["pink-chair.jpg", "A solitary pink chair against a muted sky", "Pink Chair"], ["blue-chair.jpg", "A weathered chair with blue lettering on the shore", "Blue Chair"], ["nothing.jpg", "A sign reading NOTHING in an empty landscape", "Nothing"], ["shore-installation.jpg", "A solitary installation on the distant shoreline", "Shore Installation"], ["shore-fish.jpg", "A skeletal fish sculpture on the dry shore", "Shore Fish"], ["wooden-remains.jpg", "Weathered wooden spools and debris on the shore", "Wooden Remains"], ["sos.jpg", "A red S.O.S. sign casting a shadow on the shore", "S.O.S."], ["door.jpg", "A freestanding turquoise door beneath a small cloud", "Door"], ["floating-frame.jpg", "An open rectangular frame reflected in still water", "Floating Frame"], ["fish-remains.jpg", "A large weathered fish sculpture amid wooden debris", "Fish Remains"], ["fish-reflection.jpg", "A skeletal fish sculpture reflected in calm water", "Fish Reflection"], ["raft.jpg", "A small floating platform in pale still water", "Raft"], ["broken-house.jpg", "A damaged house split into two sections in the desert", "Broken House"]];
-const gallery = document.getElementById('gallery');
-const lightbox = document.getElementById('lightbox');
-const image = document.getElementById('lightbox-image');
-let current = 0, opener;
-function show(i) {
- current = (i + photos.length) % photos.length;
- const [file, alt, title] = photos[current];
- image.src = 'images/' + file; image.alt = alt;
- document.getElementById('counter').textContent = `${current+1} / ${photos.length}`;
- document.getElementById('photo-title').textContent = title;
- document.getElementById('photo-meta').textContent = '';
- document.getElementById('photo-text').textContent = alt;
-}
-function closeViewer() { lightbox.classList.remove('open','active','is-open'); lightbox.setAttribute('aria-hidden','true'); lightbox.style.display='none'; document.body.style.overflow=''; opener?.focus(); }
-photos.forEach(([file,alt,title],i)=>{
- const b=document.createElement('button'); b.type='button'; b.className='photo'; b.setAttribute('aria-label','View '+title); b.style.cssText='border:0;padding:0;background:none;cursor:zoom-in;width:100%';
- const img=document.createElement('img'); img.src='images/'+file; img.alt=alt; img.loading='lazy'; img.style.cssText='display:block;width:100%;height:auto'; b.append(img); gallery.append(b);
- b.onclick=()=>{opener=b;show(i);lightbox.classList.add('open','active','is-open');lightbox.setAttribute('aria-hidden','false');lightbox.style.display='flex';document.body.style.overflow='hidden';lightbox.querySelector('.close').focus();};
-});
-lightbox.querySelector('.close').onclick=closeViewer;
-lightbox.querySelector('.prev').onclick=()=>show(current-1);
-lightbox.querySelector('.next').onclick=()=>show(current+1);
-lightbox.style.display='none';
-document.addEventListener('keydown',e=>{if(lightbox.getAttribute('aria-hidden')==='true')return;if(e.key==='Escape')closeViewer();if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1);});
-</script>
+  <script src="gallery.js"></script>
 </body>
 </html>
