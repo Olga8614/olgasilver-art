@@ -131,7 +131,7 @@ const photos = [
 {
     src: "images/wooden-frame.jpg",
     thumb: "thumbs/wooden-frame.jpg",
-    title: "Wooden Frame",
+    title: "Rusty Star",
     meta: "Salton Sea, California",
     text: ""
   },
