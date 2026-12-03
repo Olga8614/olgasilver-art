@@ -36,102 +36,113 @@ const photos = [
     title: "Atlas",
     meta: "Salton Sea, California",
     text: ""
-  }
+  },
   {
     src: "images/broken-house.jpg",
     thumb: "thumbs/broken-house.jpg",
     title: "Broken House",
     meta: "Salton Sea, California",
     text: ""
-  }
+  },
   {
     src: "images/raft.jpg",
     thumb: "thumbs/raft.jpg",
     title: "Raft",
     meta: "Salton Sea, California",
     text: ""
-  }
+  },
 {
     src: "images/fish-reflection.jpg",
     thumb: "thumbs/fish-reflection.jpg",
     title: "Fish Reflection",
     meta: "Salton Sea, California",
     text: ""
-  }
+  },
 {
     src: "images/fish-remains.jpg",
     thumb: "thumbs/fish-remains.jpg",
     title: "Fish on the Sand",
     meta: "Salton Sea, California",
     text: ""
-  }
+  },
 {
     src: "images/floating-frame.jpg",
     thumb: "thumbs/floating-frame.jpg",
     title: "Atlas",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/door.jpg",
     thumb: "thumbs/door.jpg",
     title: "Door to Summer",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/sos.jpg",
     thumb: "thumbs/sos.jpg",
     title: "SOS",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/wooden-remains.jpg",
     thumb: "thumbs/wooden-remains.jpg",
     title: "Wooden Remains",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+  {
     src: "images/shore-fish.jpg",
     thumb: "thumbs/shore-fish.jpg",
     title: "Fish on the Shore",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/shore-installation.jpg",
     thumb: "thumbs/shore-installation.jpg",
     title: "Hut on the Shore",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/nothing.jpg",
     thumb: "thumbs/nothing.jpg",
     title: "The Other Thing is Nothing",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/blue-chair.jpg",
     thumb: "thumbs/blue-chair.jpg",
     title: "Blue Chair",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/pink-chair.jpg",
     thumb: "thumbs/pink-chair.jpg",
     title: "Fancy Chair",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/wooden-frame.jpg",
     thumb: "thumbs/wooden-frame.jpg",
     title: "Wooden Frame",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+  {
     src: "images/structure.jpg",
     thumb: "thumbs/structure.jpg",
     title: "The Star",
     meta: "Salton Sea, California",
     text: ""
-  }{
+  },
+{
     src: "images/wheel.jpg",
     thumb: "thumbs/wheel.jpg",
     title: "Mielophone",
